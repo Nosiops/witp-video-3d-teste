@@ -1,0 +1,10 @@
+name: teste2
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  ola:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ola push"; uname -a; python3 --version
